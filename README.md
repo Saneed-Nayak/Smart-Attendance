@@ -8,7 +8,7 @@ A modern, feature-rich attendance management web application with Google Sheets 
 
 ## ✨ Features
 
-### Core Features
+### Core Features....
 - 🔐 **Admin-Only Access** - Secure login system for administrators
 - 👨‍🎓 **Student Management** - Add, edit, and remove students
 - 📋 **Attendance Tracking** - Mark attendance with Present (P) / Absent (A)
@@ -43,6 +43,7 @@ A modern, feature-rich attendance management web application with Google Sheets 
    ```bash
    npm install
    ```
+   
 
 3. **Start development server**
    ```bash
