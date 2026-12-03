@@ -2,7 +2,7 @@
 
 A modern, feature-rich attendance management web application with Google Sheets integration. Built with React, TypeScript, and Tailwind CSS.
 
-![Smart Attendance System](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)
+![Smart Attendance System](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react) 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?style=for-the-badge&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.2-38B2AC?style=for-the-badge&logo=tailwind-css)
 
